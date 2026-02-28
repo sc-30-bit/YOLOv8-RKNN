@@ -3,6 +3,9 @@
 ***This ultarlytics-main project is an instance containing several improved YOLOv8 versions.***
 
 # Requirements
+
+*First, download [`rknn_model_zoo`](https://github.com/airockchip/rknn_model_zoo)*
+
 *1.For Rknn conversion,create an environment named Rknn or whatever you like ,activate it and run this command:*
 ```bash
 pip install -r requirementsRknn.txt
